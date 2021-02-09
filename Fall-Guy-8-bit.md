@@ -1,4 +1,3 @@
-Fall Guy 8 bit
 
 How to play.
 Move up down left right with the arrow keys.
@@ -22,7 +21,7 @@ season 3
 Based off of a game I made for a game jam. The game is called Three Brave Cats. 
 Here is the game, Three Brave Cats. 
  https://arcade.makecode.com/04978-92601-05637-89537  
-Here is theThree Brave Cats fall guys 8 bit season.
+Here is the Three Brave Cats fall guys 8 bit season.
 https://arcade.makecode.com/20243-71091-25554-72716
 v4.0 Has a level up bar. 
 
